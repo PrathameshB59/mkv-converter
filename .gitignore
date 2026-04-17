@@ -1,0 +1,19 @@
+# Runtime folders
+uploads/
+outputs/
+python/
+ffmpeg/
+.deps_installed
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
